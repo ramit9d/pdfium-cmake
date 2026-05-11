@@ -1,0 +1,56 @@
+Start testing: May 09 12:08 CDT
+----------------------------------------------------------
+1/3 Testing: pdfium.smoke
+1/3 Test: pdfium.smoke
+Command: "/Users/developer/builder/my/pdfium/build-vendored/pdfium_smoke" "/Users/developer/builder/my/pdfium/testing/resources/hello_world_2_pages_split_streams.pdf"
+Directory: /Users/developer/builder/my/pdfium/build-vendored
+"pdfium.smoke" start time: May 09 12:08 CDT
+Output:
+----------------------------------------------------------
+pdfium smoke test: library initialized
+  loaded /Users/developer/builder/my/pdfium/testing/resources/hello_world_2_pages_split_streams.pdf with 2 pages
+<end of output>
+Test time =   0.36 sec
+----------------------------------------------------------
+Test Pass Reason:
+Required regular expression found. Regex=[loaded.*with 2 pages]
+"pdfium.smoke" end time: May 09 12:08 CDT
+"pdfium.smoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: pdfium.text
+2/3 Test: pdfium.text
+Command: "/Users/developer/builder/my/pdfium/build-vendored/pdfium_text" "/Users/developer/builder/my/pdfium/testing/resources/hello_world_2_pages_split_streams.pdf" "0"
+Directory: /Users/developer/builder/my/pdfium/build-vendored
+"pdfium.text" start time: May 09 12:08 CDT
+Output:
+----------------------------------------------------------
+/Users/developer/builder/my/pdfium/testing/resources/hello_world_2_pages_split_streams.pdf page 0: 30 characters
+Hello, world!
+Goodbye, world!
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Pass Reason:
+Required regular expression found. Regex=[Hello, world!]
+"pdfium.text" end time: May 09 12:08 CDT
+"pdfium.text" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: pdfium.render
+3/3 Test: pdfium.render
+Command: "/Users/developer/.local/bin/cmake" "-E" "env" "sh" "-c" "/Users/developer/builder/my/pdfium/build-vendored/pdfium_render '/Users/developer/builder/my/pdfium/testing/resources/many_rectangles.pdf' 0 1.0 > /dev/null"
+Directory: /Users/developer/builder/my/pdfium/build-vendored
+"pdfium.render" start time: May 09 12:08 CDT
+Output:
+----------------------------------------------------------
+rendering /Users/developer/builder/my/pdfium/testing/resources/many_rectangles.pdf page 0 at 200x300 (page is 200.0x300.0 pt, scale=1.00)
+<end of output>
+Test time =   0.35 sec
+----------------------------------------------------------
+Test Passed.
+"pdfium.render" end time: May 09 12:08 CDT
+"pdfium.render" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 09 12:08 CDT

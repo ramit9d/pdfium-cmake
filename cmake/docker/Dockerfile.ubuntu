@@ -1,0 +1,41 @@
+# Copyright 2026 The PDFium CMake Build Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+#
+# Ubuntu build environment for the standalone PDFium CMake harness.
+# Used to verify the Linux code paths in the harness without leaving
+# macOS. Source is expected to be bind-mounted at /src; build artifacts
+# go to /work/build-cmake.
+#
+# Usage:
+#   docker build -t pdfium-build -f cmake/docker/Dockerfile.ubuntu .
+#   docker run --rm -v "$(pwd):/src:ro" -v "$(pwd)/build-docker:/work" \
+#       pdfium-build /src/cmake/docker/build.sh
+#
+# The bind mount is read-only on /src so the host tree can't be polluted
+# by an in-tree build accident.
+
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Toolchain + every system library the default profile uses.
+# This list mirrors `cmake/README.md`'s Quick start section.
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential \
+        ca-certificates \
+        clang \
+        cmake \
+        git \
+        ninja-build \
+        pkg-config \
+        libfreetype6-dev \
+        libharfbuzz-dev \
+        libicu-dev \
+        libjpeg-turbo8-dev \
+        libpng-dev \
+        zlib1g-dev \
+        libabsl-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work

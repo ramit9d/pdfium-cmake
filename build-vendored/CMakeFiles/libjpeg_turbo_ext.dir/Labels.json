@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/CMakeFiles/libjpeg_turbo_ext"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/CMakeFiles/libjpeg_turbo_ext.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/CMakeFiles/libjpeg_turbo_ext-complete.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-build.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-configure.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-download.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-install.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-mkdir.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-patch_disconnected.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo/src/libjpeg_turbo_ext-stamp/libjpeg_turbo_ext-update_disconnected.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"libjpeg_turbo_ext"
+		],
+		"name" : "libjpeg_turbo_ext"
+	}
+}

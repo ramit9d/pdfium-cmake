@@ -1,0 +1,4 @@
+pdfium.smoke 1 0.364333
+pdfium.text 1 0.341584
+pdfium.render 1 0.349728
+---

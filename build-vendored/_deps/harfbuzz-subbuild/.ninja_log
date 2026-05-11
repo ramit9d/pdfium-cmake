@@ -1,0 +1,21 @@
+# ninja log v7
+0	22	1778346364012156474	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-mkdir	3fbd15eb087ab090
+0	22	1778346364012156474	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-mkdir	3fbd15eb087ab090
+22	42	1778346364032711135	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-download	c2d756e7062411fc
+22	42	1778346364032711135	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-download	c2d756e7062411fc
+42	63	1778346364053335087	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-update	420180423ec127b7
+42	63	1778346364053335087	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-update	420180423ec127b7
+63	82	1778346364072635209	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-patch	83c4ea391549bb1b
+63	82	1778346364072635209	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-patch	83c4ea391549bb1b
+82	103	1778346364093655494	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-configure	4758cd57e5fb300
+82	103	1778346364093655494	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-configure	4758cd57e5fb300
+103	123	1778346364113496573	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-build	ccf1b12a451445c4
+103	123	1778346364113496573	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-build	ccf1b12a451445c4
+123	144	1778346364134234733	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-install	c6c49da9c340bfb2
+123	144	1778346364134234733	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-install	c6c49da9c340bfb2
+144	165	1778346364155589184	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-test	f003ba0dd25962ac
+144	165	1778346364155589184	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-test	f003ba0dd25962ac
+165	195	1778346364185768822	CMakeFiles/harfbuzz-populate-complete	71f9dc5e35f8795d
+165	195	1778346364185768822	harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-done	71f9dc5e35f8795d
+165	195	1778346364185768822	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate-complete	71f9dc5e35f8795d
+165	195	1778346364185768822	/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-done	71f9dc5e35f8795d

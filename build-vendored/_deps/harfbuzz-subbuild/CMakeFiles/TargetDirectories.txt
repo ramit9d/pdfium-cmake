@@ -1,0 +1,3 @@
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate.dir
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/edit_cache.dir
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/rebuild_cache.dir

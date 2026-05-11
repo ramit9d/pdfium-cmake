@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-build.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-download.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-install.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-test.rule"
+		},
+		{
+			"file" : "/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"harfbuzz-populate"
+		],
+		"name" : "harfbuzz-populate"
+	}
+}

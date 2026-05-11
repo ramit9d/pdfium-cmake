@@ -1,0 +1,14 @@
+# Target labels
+ harfbuzz-populate
+# Source files and their labels
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/CMakeFiles/harfbuzz-populate-complete.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-build.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-configure.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-download.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-install.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-mkdir.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-patch.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-test.rule
+/Users/developer/builder/my/pdfium/build-vendored/_deps/harfbuzz-subbuild/harfbuzz-populate-prefix/src/harfbuzz-populate-stamp/harfbuzz-populate-update.rule

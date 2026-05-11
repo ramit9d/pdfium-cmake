@@ -1,0 +1,21 @@
+# ninja log v7
+0	20	1778346363036893861	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	978a55c7974b4b40
+0	20	1778346363036893861	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	978a55c7974b4b40
+21	40	1778346363055997983	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	a74ec03758b883b0
+21	40	1778346363055997983	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	a74ec03758b883b0
+40	59	1778346363075607188	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	4aa26b8c4d486f5
+40	59	1778346363075607188	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	4aa26b8c4d486f5
+59	79	1778346363095132976	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	736526a1a52feaf
+59	79	1778346363095132976	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	736526a1a52feaf
+79	98	1778346363114556389	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	b0d83aaff8fb2b9a
+79	98	1778346363114556389	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	b0d83aaff8fb2b9a
+98	118	1778346363133914552	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	b3961cd9dc4bc2f1
+98	118	1778346363133914552	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	b3961cd9dc4bc2f1
+118	137	1778346363153473882	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	cd57c21a0e90bb33
+118	137	1778346363153473882	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	cd57c21a0e90bb33
+137	158	1778346363174728041	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	99038e98250a7805
+137	158	1778346363174728041	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	99038e98250a7805
+158	189	1778346363205180929	CMakeFiles/freetype-populate-complete	bf67fbcb4d7d9214
+158	189	1778346363205180929	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	bf67fbcb4d7d9214
+158	189	1778346363205180929	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	bf67fbcb4d7d9214
+158	189	1778346363205180929	/Users/developer/builder/my/pdfium/build-vendored/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	bf67fbcb4d7d9214

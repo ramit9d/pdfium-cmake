@@ -1,0 +1,10 @@
+prefix=/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo-install
+exec_prefix=/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo-install
+libdir=/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo-install/lib
+includedir=/Users/developer/builder/my/pdfium/build-vendored/_deps/libjpeg_turbo-install/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.0.4
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}
